@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Channel for component communication</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <fieldName>filters</fieldName>
+        <description>Sending filters variable from carFilter to carTileList</description>
+    </lightningMessageFields>
+
+    <masterLabel>Postman</masterLabel>
+</LightningMessageChannel>
